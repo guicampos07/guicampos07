@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Guilherme%20Campos&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o%20%7C%20Back-end%20%26%20Mobile&descAlignY=58&descSize=16" width="100%" alt="Guilherme Campos"/>
+<img src="banner.png" width="100%" alt="Guilherme Campos"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=560&lines=Estudante+de+ADS+%7C+Cruzeiro+do+Sul;Node.js+%2B+Express+%2B+PostgreSQL;Buscando+est%C3%A1gio+em+desenvolvimento" alt="Typing SVG"/></a>
 
@@ -41,7 +41,7 @@ Gosto de construir software que resolve problema real: no dia a dia trabalho com
 <div align="center">
 
 <a href="https://github.com/guicampos07/loja-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=guicampos07&repo=loja-api&theme=tokyonight&hide_border=true" alt="Loja API"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=guicampos07&repo=loja-api&theme=tokyonight&hide_border=true&v=2" alt="Loja API"/>
 </a>
 
 </div>
