@@ -36,31 +36,20 @@ Gosto de construir software que resolve problema real: no dia a dia trabalho com
 
 </div>
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
 <div align="center">
 
 <a href="https://github.com/guicampos07/loja-api">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=guicampos07&repo=loja-api&theme=tokyonight&hide_border=true&v=2" alt="Loja API"/>
+<a href="https://github.com/guicampos07/app-motorista">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=guicampos07&repo=app-motorista&theme=tokyonight&hide_border=true" alt="App do Motorista"/>
+</a>
 </a>
 
 </div>
 
 **Loja API** — API REST de gestão de estoque para loja de roupas, com Node.js + Express, PostgreSQL, validação com Zod, arquitetura em camadas (routes → controllers → services → repositories), 14 testes automatizados e CI com GitHub Actions.
 
-## 📊 GitHub Stats
+**App do Motorista** — app React Native (Expo) para motoristas Uber/99: ganho líquido, R$/km, R$/hora e o tanque em litros separado por tipo de combustível, com consumo proporcional. Nasceu da minha rotina real como motorista.
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=guicampos07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guicampos07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-</div>
-
----
-
-<div align="center">
-
-💼 Aberto a oportunidades de estágio em desenvolvimento
-
-</div>
