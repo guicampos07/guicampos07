@@ -38,18 +38,7 @@ Gosto de construir software que resolve problema real: no dia a dia trabalho com
 
 ## 🚀 Projetos em destaque
 
-<div align="center">
+**[Loja API](https://github.com/guicampos07/loja-api)** — API REST de gestão de estoque para loja de roupas, com Node.js + Express, PostgreSQL, validação com Zod, arquitetura em camadas (routes → controllers → services → repositories), 14 testes automatizados e CI com GitHub Actions.
 
-<a href="https://github.com/guicampos07/loja-api">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=guicampos07&repo=loja-api&theme=tokyonight&hide_border=true&v=2" alt="Loja API"/>
-<a href="https://github.com/guicampos07/app-motorista">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=guicampos07&repo=app-motorista&theme=tokyonight&hide_border=true" alt="App do Motorista"/>
-</a>
-</a>
-
-</div>
-
-**Loja API** — API REST de gestão de estoque para loja de roupas, com Node.js + Express, PostgreSQL, validação com Zod, arquitetura em camadas (routes → controllers → services → repositories), 14 testes automatizados e CI com GitHub Actions.
-
-**App do Motorista** — app React Native (Expo) para motoristas Uber/99: ganho líquido, R$/km, R$/hora e o tanque em litros separado por tipo de combustível, com consumo proporcional. Nasceu da minha rotina real como motorista.
+**[App do Motorista](https://github.com/guicampos07/app-motorista)** — app React Native (Expo) para motoristas Uber/99: ganho líquido, R$/km, R$/hora e o tanque em litros separado por tipo de combustível, com consumo proporcional. Nasceu da minha rotina real como motorista.
 
